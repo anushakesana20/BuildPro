@@ -1,0 +1,104 @@
+{
+  "_note": "Canonical list of the house types in the BuildPro app (src/data/constants.ts HOUSE_TYPES). A test fails if this file and constants.ts disagree.",
+  "house_types": [
+    {
+      "id": "modern-house",
+      "name": "Modern House",
+      "aliases": [
+        "Modern"
+      ]
+    },
+    {
+      "id": "luxury-house",
+      "name": "Luxury House",
+      "aliases": [
+        "Luxury"
+      ]
+    },
+    {
+      "id": "farmhouse",
+      "name": "Farmhouse",
+      "aliases": [
+        "Farm House"
+      ]
+    },
+    {
+      "id": "contemporary-house",
+      "name": "Contemporary House",
+      "aliases": [
+        "Contemporary"
+      ]
+    },
+    {
+      "id": "kerala-house",
+      "name": "Kerala-Style House",
+      "aliases": [
+        "Kerala House",
+        "Kerala Style House"
+      ]
+    },
+    {
+      "id": "courtyard-house",
+      "name": "Courtyard House",
+      "aliases": [
+        "Courtyard"
+      ]
+    },
+    {
+      "id": "1bhk",
+      "name": "1 BHK",
+      "aliases": []
+    },
+    {
+      "id": "2bhk",
+      "name": "2 BHK",
+      "aliases": []
+    },
+    {
+      "id": "3bhk",
+      "name": "3 BHK",
+      "aliases": []
+    },
+    {
+      "id": "4bhk",
+      "name": "4 BHK",
+      "aliases": []
+    },
+    {
+      "id": "duplex",
+      "name": "Duplex",
+      "aliases": []
+    },
+    {
+      "id": "villa",
+      "name": "Modern Villa",
+      "aliases": [
+        "Villa"
+      ]
+    },
+    {
+      "id": "traditional",
+      "name": "Traditional Indian House",
+      "aliases": [
+        "Traditional House",
+        "Traditional"
+      ]
+    },
+    {
+      "id": "compact",
+      "name": "Compact House",
+      "aliases": [
+        "Compact"
+      ]
+    },
+    {
+      "id": "rental",
+      "name": "Rental / Investment House",
+      "aliases": [
+        "Rental House",
+        "Rental",
+        "Investment House"
+      ]
+    }
+  ]
+}

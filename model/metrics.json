@@ -1,0 +1,234 @@
+{
+  "format_version": 3,
+  "numeric_features": [
+    "plot_length_ft",
+    "plot_width_ft",
+    "floors",
+    "bedrooms",
+    "bathrooms",
+    "builtup_area_sqft",
+    "plot_area_sqft",
+    "coverage_ratio"
+  ],
+  "categorical_features": [
+    "house_type"
+  ],
+  "targets": [
+    "material_cost",
+    "labour_cost",
+    "other_cost"
+  ],
+  "total_is_sum_of_targets": true,
+  "targets_are_per_sqft": true,
+  "supported_house_types": [
+    "modern-house",
+    "luxury-house",
+    "farmhouse",
+    "contemporary-house",
+    "kerala-house",
+    "courtyard-house",
+    "1bhk",
+    "2bhk",
+    "3bhk",
+    "4bhk",
+    "duplex",
+    "villa",
+    "traditional",
+    "compact",
+    "rental"
+  ],
+  "feature_ranges": {
+    "plot_length_ft": [
+      30.0,
+      90.0
+    ],
+    "plot_width_ft": [
+      20.0,
+      60.0
+    ],
+    "floors": [
+      1.0,
+      3.0
+    ],
+    "bedrooms": [
+      1.0,
+      6.0
+    ],
+    "bathrooms": [
+      1.0,
+      7.0
+    ],
+    "builtup_area_sqft": [
+      378.0,
+      9532.0
+    ],
+    "plot_area_sqft": [
+      750.0,
+      5400.0
+    ],
+    "coverage_ratio": [
+      0.45111111111111113,
+      0.6483823529411765
+    ]
+  },
+  "model_name": "RandomForestRegressor",
+  "model_version": "rf-202611280814-56d10aad",
+  "trained_at": "2026-11-28T08:14:14.318224+00:00",
+  "training_rows": 500,
+  "real_rows": 0,
+  "synthetic_or_unverified_rows": 500,
+  "data_is_synthetic": true,
+  "experimental": true,
+  "source_dataset": "construction_data_synthetic.csv",
+  "load_info": {
+    "rows_in_files": 500,
+    "rows_dropped": 0,
+    "unknown_house_type_values": []
+  },
+  "metrics": {
+    "train_rows": 400,
+    "test_rows": 100,
+    "test_size": 0.2,
+    "random_state": 42,
+    "split": "stratified by house_type",
+    "mae": 306038.78040307865,
+    "r2": 0.9892804860151269,
+    "mape_percent": 5.074024706931885,
+    "baseline_area_times_average_rate_mae": 955694.6343292692,
+    "baseline_area_times_average_rate_r2": 0.8644605670961296,
+    "material_cost_mae": 235325.98438827804,
+    "material_cost_r2": 0.9805038827948586,
+    "labour_cost_mae": 133822.70938155398,
+    "labour_cost_r2": 0.9672336803740574,
+    "other_cost_mae": 147011.47743920167,
+    "other_cost_r2": 0.7624795920042786,
+    "per_house_type": {
+      "modern-house": {
+        "test_rows": 7,
+        "train_rows": 27,
+        "mae": 246682.4470901195,
+        "mape_percent": 4.75167822701688
+      },
+      "luxury-house": {
+        "test_rows": 7,
+        "train_rows": 27,
+        "mae": 641613.3778334523,
+        "mape_percent": 6.880699956228378
+      },
+      "farmhouse": {
+        "test_rows": 7,
+        "train_rows": 27,
+        "mae": 339668.7291990492,
+        "mape_percent": 6.292363707083346
+      },
+      "contemporary-house": {
+        "test_rows": 7,
+        "train_rows": 27,
+        "mae": 120705.83811068998,
+        "mape_percent": 3.421839674766395
+      },
+      "kerala-house": {
+        "test_rows": 7,
+        "train_rows": 27,
+        "mae": 155118.83000599654,
+        "mape_percent": 2.7907522005701035
+      },
+      "courtyard-house": {
+        "test_rows": 6,
+        "train_rows": 27,
+        "mae": 379120.27172625036,
+        "mape_percent": 4.941884771174228
+      },
+      "1bhk": {
+        "test_rows": 6,
+        "train_rows": 27,
+        "mae": 187996.49388199943,
+        "mape_percent": 6.095483917350814
+      },
+      "2bhk": {
+        "test_rows": 6,
+        "train_rows": 27,
+        "mae": 127911.291814262,
+        "mape_percent": 3.8056706131955353
+      },
+      "3bhk": {
+        "test_rows": 7,
+        "train_rows": 26,
+        "mae": 247677.94591617605,
+        "mape_percent": 5.055243741368512
+      },
+      "4bhk": {
+        "test_rows": 7,
+        "train_rows": 26,
+        "mae": 231059.77168363024,
+        "mape_percent": 5.257706055721567
+      },
+      "duplex": {
+        "test_rows": 7,
+        "train_rows": 26,
+        "mae": 510667.7786215469,
+        "mape_percent": 4.593504300222782
+      },
+      "villa": {
+        "test_rows": 7,
+        "train_rows": 26,
+        "mae": 757131.9698392487,
+        "mape_percent": 5.085238443996719
+      },
+      "traditional": {
+        "test_rows": 6,
+        "train_rows": 27,
+        "mae": 105957.4673708987,
+        "mape_percent": 3.563412453785839
+      },
+      "compact": {
+        "test_rows": 7,
+        "train_rows": 26,
+        "mae": 191890.40382519123,
+        "mape_percent": 6.801052308931681
+      },
+      "rental": {
+        "test_rows": 6,
+        "train_rows": 27,
+        "mae": 283740.874445282,
+        "mape_percent": 6.742201641467593
+      }
+    },
+    "real_test_rows": 0,
+    "real_rows_note": "Fewer than 20 real rows were held out, so no real-world accuracy can be reported."
+  },
+  "top_feature_importances": [
+    {
+      "feature": "cat__house_type_luxury-house",
+      "importance": 0.301
+    },
+    {
+      "feature": "remainder__bedrooms",
+      "importance": 0.2337
+    },
+    {
+      "feature": "cat__house_type_villa",
+      "importance": 0.1685
+    },
+    {
+      "feature": "cat__house_type_courtyard-house",
+      "importance": 0.0421
+    },
+    {
+      "feature": "remainder__builtup_area_sqft",
+      "importance": 0.0279
+    },
+    {
+      "feature": "remainder__coverage_ratio",
+      "importance": 0.0263
+    },
+    {
+      "feature": "cat__house_type_rental",
+      "importance": 0.0252
+    },
+    {
+      "feature": "remainder__plot_area_sqft",
+      "importance": 0.0206
+    }
+  ]
+}

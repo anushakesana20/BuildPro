@@ -1,0 +1,4 @@
+# Edge Function settings. verify_jwt = true: the platform rejects requests without a valid user JWT before the function runs.
+[functions.predict-cost]
+verify_jwt = true
+entrypoint = "./functions/predict-cost/index.ts"
